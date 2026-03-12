@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Contatos - camp code</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+<div class="container">
+
+    <!-- GET -->
+    <div class="row mt-4">
+        <h3>Contatos (GET)</h3>
+    </div>
+
+   <form method="get" class="row mt-3">
+        <div class="col-9">
+            <label>Digite algo para a pesquisa</label>
+            <input type="text" name="pesquisa" class="form-control">
+        </div>
+
+        <div class="col-3">
+            <button type="submit" class="btn btn-primary mt-4 col-12">
+                Pesquisar
+            </button>
+
+        </div>
+   </form>
+
+    <p>Pesquisou: {{ context['pesquisa'] }}</p>
+
+    <hr>
+
+    <!-- POST -->
+    <div class="row mt-4">
+        <h3>Formulário POST</h3>
+    </div>
+
+    <form method="post" class="row mt-3">
+        <!--=========Nome=========-->
+        <div class="col-6">
+            <label>Nome</label>
+            <input type="text" name="nome" class="form-control" required>
+        </div>
+
+        <!--======email======-->
+        <div class="col-6">
+            <label>E-Mail</label>
+            <input type="email" name="email" class="form-control"
+             required>
+        </div>
+
+        <!--====Assunto====-->
+        <div class="col-12">
+            <label>Assunto</label>
+            <input type="text" name="assunto" class="form-control"
+            required>
+        </div>
+
+        <!--====Mensagem====-->
+        <div class="col-12">
+            <label>Mensagem</label>
+            <input type="text" name="mensagem" class="form-control" 
+            required>
+        </div>
+
+        <div class="col-4">
+            <button type="submit" class="btn btn-dark mt-4 col-8">Salvar</button>
+        </div>
+    </form>
+
+</div>
+</body>
+</html>
+
+    
+    
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>   
+</body>
+</html>

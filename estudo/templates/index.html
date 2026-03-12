@@ -10,11 +10,21 @@
         <h3>Estudo Flask</h3>
         <h5>@campcodeBrasil</h5>
     </div>
-
+    <!-- Detalhe quando eu tiver recuperando variavel sempre dentro de chaves dublas-->
     <div>
-        <h1>Bem vindos a aula de Flask!!!</h1
+        <p>Bem vindos {{context.usuario}} a aula de Flask!!!</p>
+        <p>Sua idade {{context.idade}}</p>
+
+        <a href="{{url_for('routes.contato')}}">Link para Contato</a>
+
             >
     </div>
+
+    {% if sucesso %}
+        <p style="color: green;">Mensagem enviada com sucesso!</p>
+    {% endif %}
+
+
     
 </body>
 </html>
